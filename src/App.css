@@ -1,0 +1,45 @@
+@import "tailwindcss";
+.navbar {
+   position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: beige;
+  color: rgb(15, 15, 15);
+  
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-links li:hover {
+  color: #f4c430;
+}
+
+.highlight {
+  background-color: #f4c430;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: black;
+  font-weight: 600;
+}
+
+.highlight:hover {
+  background-color: #ffd95e;
+}

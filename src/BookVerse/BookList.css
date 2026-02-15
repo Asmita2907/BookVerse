@@ -1,0 +1,88 @@
+.booklist {
+  padding: 80px 10%;
+  background: #f8fafc;
+}
+
+.booklist-title {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 50px;
+  color: #1e40af;
+}
+
+/* Container */
+.book-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Card */
+.book-card {
+  display: flex;
+  gap: 25px;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+  transition: 0.3s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image */
+.book-card img {
+  width: 160px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Content */
+.book-content {
+  flex: 1;
+}
+
+.book-content h2 {
+  margin-bottom: 5px;
+}
+
+.book-content h4 {
+  margin-bottom: 10px;
+  color: #6366f1;
+  font-weight: 500;
+}
+
+.book-content p {
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* Footer */
+.book-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rating {
+  color: #f59e0b;
+  font-weight: bold;
+}
+
+.book-footer button {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  background: #1e40af;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.book-footer button:hover {
+  background: #1e3a8a;
+}
